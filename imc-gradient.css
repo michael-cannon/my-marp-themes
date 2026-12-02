@@ -291,13 +291,50 @@ section.visual::after {
   color: rgba(255, 255, 255, 0.7);
 }
 
+/* Visual-specific cover refinements. */
+section.visual {
+  background-color: var(--imc-navy);
+}
+
+section.visual h1,
+section.visual h2,
+section.visual h3,
+section.visual h4,
+section.visual h5,
+section.visual h6 {
+  box-sizing: border-box;
+  background-color: rgba(18, 43, 79, 0.92);
+}
+
+section.visual p {
+  box-sizing: border-box;
+  background-color: rgba(18, 43, 79, 0.92);
+  color: #FFFFFF;
+}
+
+section.visual footer {
+  color: #FFFFFF;
+  background-color: rgba(18, 43, 79, 0.92);
+  width: fit-content;
+  padding: 0.15em 0.35em;
+  border-radius: 4px;
+}
+
+section.visual footer a {
+  color: #FFFFFF;
+}
+
+section.visual::after {
+  color: #FFFFFF;
+  text-shadow: 0 1px 3px #122B4F;
+}
+
 /* =========================================================
    EXERCISE / FOCUS: LEARNER ACTION (focus is legacy)
    What should I think, say, write, revise, or do?
    ========================================================= */
 
-section.focus,
-section.exercise {
+section.focus {
   border-left: 10px solid var(--imc-gold);
 
   background-image:
@@ -308,6 +345,12 @@ section.exercise {
       var(--imc-white) 0%,
       var(--imc-paper) 55%,
       #E7EEF9 100%);
+}
+
+section.exercise {
+  background-color: #FCE8BF;
+  background-image: linear-gradient(135deg, #FFF9E9 0%, #FCE8BF 50%, #F4CF92 100%);
+  border-left: 10px solid var(--imc-gold);
 }
 
 section.focus h1,
@@ -529,11 +572,9 @@ section.tiny table {
    ========================================================= */
 
 section.practice {
-  background-image:
-    linear-gradient(135deg,
-      #EEF3FA 0%,
-      #DCE7F7 55%,
-      #B9CBE8 100%);
+  background-color: #DCE7F7;
+  background-image: linear-gradient(135deg, #F0F5FD 0%, #DCE7F7 45%, #A6BFE7 100%);
+  box-shadow: inset 10px 0 0 #315E91;
   color: var(--imc-ink);
 }
 
@@ -544,70 +585,4 @@ section.practice {
 img[alt~="center"] {
   display: block;
   margin: 0 auto;
-}
-
-/* =========================================================
-   PARTICIPATION CUES AND VISUAL CONTRAST
-   Explicit class rules.
-   ========================================================= */
-
-section.practice {
-  background-color: #DCE7F7;
-  background-image: linear-gradient(135deg, #F0F5FD 0%, #DCE7F7 45%, #A6BFE7 100%);
-  box-shadow: inset 10px 0 0 #315E91;
-}
-
-section.exercise {
-  background-color: #FCE8BF;
-  background-image: linear-gradient(135deg, #FFF9E9 0%, #FCE8BF 50%, #F4CF92 100%);
-  border-left: 10px solid var(--imc-gold);
-}
-
-/* Match the working section cover treatment on visual slides. */
-section.visual {
-  color: #FFFFFF;
-  background-color: #122B4F;
-  background-image: linear-gradient(135deg, #122B4F 0%, #173B6C 65%, #315E91 100%);
-}
-
-section.visual h1,
-section.visual h2,
-section.visual h3,
-section.visual h4,
-section.visual h5,
-section.visual h6 {
-  width: fit-content;
-  max-width: 100%;
-  box-sizing: border-box;
-  padding: 0.15em 0.35em;
-  background-color: rgba(18, 43, 79, 0.92);
-  border-radius: 6px;
-  color: #F2A900;
-}
-
-section.visual p {
-  width: fit-content;
-  max-width: 100%;
-  box-sizing: border-box;
-  padding: 0.15em 0.35em;
-  background-color: rgba(18, 43, 79, 0.92);
-  border-radius: 6px;
-  color: #FFFFFF;
-}
-
-section.visual footer {
-  color: #FFFFFF;
-  background-color: rgba(18, 43, 79, 0.92);
-  width: fit-content;
-  padding: 0.15em 0.35em;
-  border-radius: 4px;
-}
-
-section.visual footer a {
-  color: #FFFFFF;
-}
-
-section.visual::after {
-  color: #FFFFFF;
-  text-shadow: 0 1px 3px #122B4F;
 }
