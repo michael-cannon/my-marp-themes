@@ -585,7 +585,7 @@ section.visual h6 {
   color: #F2A900;
 }
 
-section visual p {
+section.visual p {
   width: fit-content;
   max-width: 100%;
   box-sizing: border-box;
