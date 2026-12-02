@@ -3,6 +3,9 @@
 /*
  * IMC English Gradient Theme
  *
+ * Approved treatments for new decks: Default (no class), section,
+ * visual, practice, exercise, tiny. Legacy classes remain for existing decks.
+ *
  * Brand character:
  * Professional, human, conversational, and occasionally playful.
  *
@@ -218,11 +221,12 @@ section.blue a {
 }
 
 /* =========================================================
-   SECTION: MAJOR TRANSITION
-   Where are we now?
+   SECTION / VISUAL: SHARED COVER TREATMENT
+   Lesson transitions and full-background image slides
    ========================================================= */
 
-section.section {
+section.section,
+section.visual {
   background-image:
     linear-gradient(135deg,
       #122B4F 0%,
@@ -237,7 +241,13 @@ section.section h2,
 section.section h3,
 section.section h4,
 section.section h5,
-section.section h6 {
+section.section h6,
+section.visual h1,
+section.visual h2,
+section.visual h3,
+section.visual h4,
+section.visual h5,
+section.visual h6 {
   width: fit-content;
   max-width: 100%;
   padding: 0.15em 0.35em;
@@ -246,7 +256,8 @@ section.section h6 {
   color: var(--imc-gold);
 }
 
-section.section p {
+section.section p,
+section.visual p {
   width: fit-content;
   max-width: 100%;
   padding: 0.15em 0.35em;
@@ -255,11 +266,14 @@ section.section p {
 }
 
 section.section strong,
-section.section li::marker {
+section.section li::marker,
+section.visual strong,
+section.visual li::marker {
   color: var(--imc-gold);
 }
 
-section.section a {
+section.section a,
+section.visual a {
   color: var(--imc-white);
 
   text-decoration: underline;
@@ -270,16 +284,20 @@ section.section a {
 
 section.section header,
 section.section footer,
-section.section::after {
+section.section::after,
+section.visual header,
+section.visual footer,
+section.visual::after {
   color: rgba(255, 255, 255, 0.7);
 }
 
 /* =========================================================
-   FOCUS: LEARNER ACTION
+   EXERCISE / FOCUS: LEARNER ACTION (focus is legacy)
    What should I think, say, write, revise, or do?
    ========================================================= */
 
-section.focus {
+section.focus,
+section.exercise {
   border-left: 10px solid var(--imc-gold);
 
   background-image:
@@ -297,7 +315,13 @@ section.focus h2,
 section.focus h3,
 section.focus h4,
 section.focus h5,
-section.focus h6 {
+section.focus h6,
+section.exercise h1,
+section.exercise h2,
+section.exercise h3,
+section.exercise h4,
+section.exercise h5,
+section.exercise h6 {
   color: var(--imc-navy);
 }
 
@@ -305,7 +329,8 @@ section.focus h6 {
  * Gold remains an accent rather than body text because its
  * contrast can weaken on pale projected backgrounds.
  */
-section.focus strong {
+section.focus strong,
+section.exercise strong {
   color: var(--imc-navy);
 
   text-decoration-line: underline;
@@ -314,7 +339,8 @@ section.focus strong {
   text-underline-offset: 0.12em;
 }
 
-section.focus li::marker {
+section.focus li::marker,
+section.exercise li::marker {
   color: var(--imc-navy);
 }
 
@@ -481,15 +507,34 @@ section.choice blockquote {
 }
 
 /* =========================================================
-   TINY TEXT: LAST RESORT
+   TINY / TINYTEXT: LAST RESORT (tinytext is legacy)
    ========================================================= */
 
 section.tinytext p,
 section.tinytext ul,
 section.tinytext ol,
 section.tinytext blockquote,
-section.tinytext table {
+section.tinytext table,
+section.tiny p,
+section.tiny ul,
+section.tiny ol,
+section.tiny blockquote,
+section.tiny table {
   font-size: 0.65em;
+}
+
+/* =========================================================
+   PRACTICE: MODELS AND DEMONSTRATIONS
+   How can I do it? Keep inline dialogue and emphasis natural.
+   ========================================================= */
+
+section.practice {
+  background-image:
+    linear-gradient(135deg,
+      #EEF3FA 0%,
+      #DCE7F7 55%,
+      #B9CBE8 100%);
+  color: var(--imc-ink);
 }
 
 /* =========================================================
@@ -499,4 +544,78 @@ section.tinytext table {
 img[alt~="center"] {
   display: block;
   margin: 0 auto;
+}
+
+/* =========================================================
+   PARTICIPATION CUES AND VISUAL CONTRAST
+   Explicit class rules, including Marpit background content.
+   ========================================================= */
+
+section.practice {
+  background-color: #DCE7F7;
+  background-image: linear-gradient(135deg, #F0F5FD 0%, #DCE7F7 45%, #A6BFE7 100%);
+  box-shadow: inset 10px 0 0 #315E91;
+}
+
+section.exercise {
+  background-color: #FCE8BF;
+  background-image: linear-gradient(135deg, #FFF9E9 0%, #FCE8BF 50%, #F4CF92 100%);
+  border-left: 10px solid var(--imc-gold);
+}
+
+/* Match the working section cover treatment on visual slides. */
+section.visual {
+  color: #FFFFFF;
+  background-color: #122B4F;
+  background-image: linear-gradient(135deg, #122B4F 0%, #173B6C 65%, #315E91 100%);
+}
+
+section.visual h1,
+section.visual h2,
+section.visual h3,
+section.visual h4,
+section.visual h5,
+section.visual h6,
+section[data-marpit-advanced-background="content"].visual h1,
+section[data-marpit-advanced-background="content"].visual h2,
+section[data-marpit-advanced-background="content"].visual h3,
+section[data-marpit-advanced-background="content"].visual h4,
+section[data-marpit-advanced-background="content"].visual h5,
+section[data-marpit-advanced-background="content"].visual h6 {
+  width: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 0.15em 0.35em;
+  background-color: rgba(18, 43, 79, 0.92);
+  border-radius: 6px;
+  color: #F2A900;
+}
+
+section.visual p,
+section[data-marpit-advanced-background="content"].visual p {
+  width: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 0.15em 0.35em;
+  background-color: rgba(18, 43, 79, 0.92);
+  border-radius: 6px;
+  color: #FFFFFF;
+}
+
+section.visual footer,
+section[data-marpit-advanced-background="content"].visual footer {
+  color: #FFFFFF;
+  background-color: rgba(18, 43, 79, 0.92);
+  width: fit-content;
+  padding: 0.15em 0.35em;
+  border-radius: 4px;
+}
+
+section.visual footer a {
+  color: #FFFFFF;
+}
+
+section.visual::after {
+  color: #FFFFFF;
+  text-shadow: 0 1px 3px #122B4F;
 }
