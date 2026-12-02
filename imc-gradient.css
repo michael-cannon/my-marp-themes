@@ -548,7 +548,7 @@ img[alt~="center"] {
 
 /* =========================================================
    PARTICIPATION CUES AND VISUAL CONTRAST
-   Explicit class rules, including Marpit background content.
+   Explicit class rules.
    ========================================================= */
 
 section.practice {
@@ -575,13 +575,7 @@ section.visual h2,
 section.visual h3,
 section.visual h4,
 section.visual h5,
-section.visual h6,
-section[data-marpit-advanced-background="content"].visual h1,
-section[data-marpit-advanced-background="content"].visual h2,
-section[data-marpit-advanced-background="content"].visual h3,
-section[data-marpit-advanced-background="content"].visual h4,
-section[data-marpit-advanced-background="content"].visual h5,
-section[data-marpit-advanced-background="content"].visual h6 {
+section.visual h6 {
   width: fit-content;
   max-width: 100%;
   box-sizing: border-box;
@@ -591,8 +585,7 @@ section[data-marpit-advanced-background="content"].visual h6 {
   color: #F2A900;
 }
 
-section.visual p,
-section[data-marpit-advanced-background="content"].visual p {
+section visual p {
   width: fit-content;
   max-width: 100%;
   box-sizing: border-box;
@@ -602,8 +595,7 @@ section[data-marpit-advanced-background="content"].visual p {
   color: #FFFFFF;
 }
 
-section.visual footer,
-section[data-marpit-advanced-background="content"].visual footer {
+section.visual footer {
   color: #FFFFFF;
   background-color: rgba(18, 43, 79, 0.92);
   width: fit-content;
