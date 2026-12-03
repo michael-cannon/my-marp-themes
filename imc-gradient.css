@@ -1,7 +1,7 @@
 /* @theme imc-gradient */
 
 /*
- * IMC English Gradient Theme | Taiwanese Natural Heritage
+ * IMC English Gradient Theme | Taiwanese Contemporary Heritage
  *
  * Approved treatments for new decks: Default (no class), section,
  * visual, practice, exercise, tiny. Legacy classes remain for existing decks.
@@ -10,13 +10,13 @@
  * Professional, human, conversational, and occasionally playful.
  *
  * Core colors:
- * Mountain Blue: #344F60
+ * Mountain Blue: #263F50
  * White: #FFFFFF
- * Muted Gold: #C3A16B
- * Jade Green: #527B79
- * Rice Paper: #F7F3E9
- * Brick Red: #A65B4D
- * Tea Green: #81947A
+ * Antique Gold: #B69A60
+ * Deep Jade: #35665E
+ * Porcelain White: #FAF9F6
+ * Brick Red: #A15343
+ * Tea Green: #82977F
  */
 
 @import "default";
@@ -24,17 +24,18 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Vollkorn:wght@600;700&display=swap");
 
 :root {
-  --imc-navy: #344F60;
+  --imc-navy: #263F50;
   --imc-white: #FFFFFF;
-  --imc-gold: #C3A16B;
-  --imc-blue: #527B79;
-  --imc-paper: #F7F3E9;
-  --imc-peach: #A65B4D;
-  --imc-tea: #81947A;
+  --imc-gold: #B69A60;
+  --imc-blue: #35665E;
+  --imc-paper: #FAF9F6;
+  --imc-peach: #A15343;
+  --imc-tea: #82977F;
   --imc-cover-gold: #E8D3A7;
+  /* Legacy light gold accent */
   --imc-ink: #171717;
   --imc-gray: #666666;
-  --imc-light-gray: #D3D5CC;
+  --imc-light-gray: #D6DAD7;
 
   font-family:
     Inter,
@@ -55,10 +56,10 @@ section {
 
   background-image:
     radial-gradient(circle at 0% 10%,
-      rgba(82, 123, 121, 0.20),
+      rgba(53, 102, 94, 0.08),
       transparent 32%),
     radial-gradient(circle at 100% 100%,
-      rgba(195, 161, 107, 0.10),
+      rgba(182, 154, 96, 0.03),
       transparent 28%),
     linear-gradient(135deg,
       var(--imc-white) 0%,
@@ -119,7 +120,7 @@ li {
 }
 
 li::marker {
-  color: var(--imc-gold);
+  color: var(--imc-blue);
 }
 
 strong {
@@ -147,7 +148,7 @@ pre {
 mark {
   padding: 0 3px 2px;
 
-  background-color: var(--imc-gold);
+  background-color: #EFE7D5;
   color: var(--imc-ink);
 }
 
@@ -156,7 +157,7 @@ mark {
    ========================================================= */
 
 blockquote {
-  border-left-color: var(--imc-gold);
+  border-left-color: var(--imc-blue);
 
   background-color: rgba(255, 255, 255, 0.45);
   color: var(--imc-navy);
@@ -198,9 +199,9 @@ section::after {
 section.blue {
   background-image:
     linear-gradient(135deg,
-      #EEF3F1 0%,
-      #DCE8E3 55%,
-      #BDD2CD 100%);
+      #F7FAF9 0%,
+      #EDF3F0 55%,
+      #E1EBE6 100%);
 
   color: var(--imc-ink);
 }
@@ -232,9 +233,9 @@ section.section,
 section.visual {
   background-image:
     linear-gradient(135deg,
-      #344F60 0%,
-      #41666B 65%,
-      #527B79 100%);
+      #263F50 0%,
+      #2D5358 65%,
+      #35665E 100%);
 
   color: var(--imc-white);
 }
@@ -254,9 +255,9 @@ section.visual h6 {
   width: fit-content;
   max-width: 100%;
   padding: 0.15em 0.35em;
-  background-color: rgba(52, 79, 96, 0.85);
-  border-radius: 6px;
-  color: var(--imc-cover-gold);
+  background-color: rgba(38, 63, 80, 0.85);
+  border-radius: 4px;
+  color: var(--imc-paper);
 }
 
 section.section p,
@@ -264,15 +265,15 @@ section.visual p {
   width: fit-content;
   max-width: 100%;
   padding: 0.15em 0.35em;
-  background-color: rgba(52, 79, 96, 0.85);
-  border-radius: 6px;
+  background-color: rgba(38, 63, 80, 0.85);
+  border-radius: 4px;
 }
 
 section.section strong,
 section.section li::marker,
 section.visual strong,
 section.visual li::marker {
-  color: var(--imc-cover-gold);
+  color: var(--imc-paper);
 }
 
 section.section a,
@@ -280,7 +281,7 @@ section.visual a {
   color: var(--imc-white);
 
   text-decoration: underline;
-  text-decoration-color: var(--imc-cover-gold);
+  text-decoration-color: var(--imc-paper);
   text-decoration-thickness: 2px;
   text-underline-offset: 0.12em;
 }
@@ -306,18 +307,18 @@ section.visual h4,
 section.visual h5,
 section.visual h6 {
   box-sizing: border-box;
-  background-color: rgba(52, 79, 96, 0.92);
+  background-color: rgba(38, 63, 80, 0.92);
 }
 
 section.visual p {
   box-sizing: border-box;
-  background-color: rgba(52, 79, 96, 0.92);
+  background-color: rgba(38, 63, 80, 0.92);
   color: #FFFFFF;
 }
 
 section.visual footer {
   color: #FFFFFF;
-  background-color: rgba(52, 79, 96, 0.92);
+  background-color: rgba(38, 63, 80, 0.92);
   width: fit-content;
   padding: 0.15em 0.35em;
   border-radius: 4px;
@@ -329,7 +330,7 @@ section.visual footer a {
 
 section.visual::after {
   color: #FFFFFF;
-  text-shadow: 0 1px 3px #344F60;
+  text-shadow: 0 1px 3px #263F50;
 }
 
 /* =========================================================
@@ -342,17 +343,17 @@ section.focus {
 
   background-image:
     radial-gradient(circle at 85% 15%,
-      rgba(82, 123, 121, 0.30),
+      rgba(53, 102, 94, 0.10),
       transparent 35%),
     linear-gradient(135deg,
       var(--imc-white) 0%,
       var(--imc-paper) 55%,
-      #E4ECE8 100%);
+      #E9F0EC 100%);
 }
 
 section.exercise {
-  background-color: #EFE1C8;
-  background-image: linear-gradient(135deg, #FBF7ED 0%, #EFE1C8 50%, #E4CCAA 100%);
+  background-color: #FAF5F1;
+  background-image: linear-gradient(135deg, #FFFFFF 0%, #FAF5F1 50%, #F5EBE5 100%);
   border-left: 10px solid var(--imc-peach);
 }
 
@@ -372,16 +373,16 @@ section.exercise h6 {
 }
 
 /*
- * Gold remains an accent rather than body text because its
- * contrast can weaken on pale projected backgrounds.
+ * Brick red provides a restrained action accent.
+ * Dark text maintains contrast on pale backgrounds.
  */
 section.focus strong,
 section.exercise strong {
   color: var(--imc-navy);
 
   text-decoration-line: underline;
-  text-decoration-color: var(--imc-gold);
-  text-decoration-thickness: 3px;
+  text-decoration-color: var(--imc-peach);
+  text-decoration-thickness: 2px;
   text-underline-offset: 0.12em;
 }
 
@@ -405,10 +406,10 @@ section.casual {
 
   background-image:
     radial-gradient(circle at 90% 12%,
-      rgba(166, 91, 77, 0.15),
+      rgba(161, 83, 67, 0.07),
       transparent 28%),
     radial-gradient(circle at 8% 88%,
-      rgba(82, 123, 121, 0.22),
+      rgba(53, 102, 94, 0.08),
       transparent 30%),
     linear-gradient(135deg,
       var(--imc-white) 0%,
@@ -446,10 +447,10 @@ section.casual blockquote {
 section.thought {
   background-image:
     radial-gradient(circle at 88% 14%,
-      rgba(195, 161, 107, 0.18),
+      rgba(182, 154, 96, 0.06),
       transparent 30%),
     linear-gradient(135deg,
-      #FFFCF6 0%,
+      #FFFFFF 0%,
       var(--imc-paper) 100%);
 }
 
@@ -478,10 +479,10 @@ section.thought strong {
 section.dialogue {
   background-image:
     radial-gradient(circle at 5% 12%,
-      rgba(82, 123, 121, 0.22),
+      rgba(53, 102, 94, 0.08),
       transparent 30%),
     radial-gradient(circle at 95% 88%,
-      rgba(195, 161, 107, 0.13),
+      rgba(182, 154, 96, 0.04),
       transparent 28%),
     linear-gradient(135deg,
       var(--imc-white) 0%,
@@ -512,8 +513,8 @@ section.dialogue blockquote {
   margin: 0.15em 0 0.7em;
   padding: 0.5em 0.75em;
 
-  border: 1px solid rgba(52, 79, 96, 0.14);
-  border-left: 6px solid var(--imc-gold);
+  border: 1px solid rgba(38, 63, 80, 0.14);
+  border-left: 6px solid var(--imc-blue);
   border-radius: 12px;
 
   background-color: rgba(255, 255, 255, 0.72);
@@ -529,8 +530,8 @@ section.choice {
   background-image:
     linear-gradient(135deg,
       #FFFFFF 0%,
-      #F7F3E9 50%,
-      #EEF3F1 100%);
+      #FAF9F6 50%,
+      #F7FAF9 100%);
 }
 
 section.choice table {
@@ -575,9 +576,9 @@ section.tiny table {
    ========================================================= */
 
 section.practice {
-  background-color: #E0E8D8;
-  background-image: linear-gradient(135deg, #F1F5EC 0%, #E0E8D8 45%, #C0CDB6 100%);
-  box-shadow: inset 10px 0 0 var(--imc-tea);
+  background-color: #F0F5F1;
+  background-image: linear-gradient(135deg, #FFFFFF 0%, #F0F5F1 45%, #E4EEE7 100%);
+  box-shadow: inset 10px 0 0 var(--imc-blue);
   color: var(--imc-ink);
 }
 
