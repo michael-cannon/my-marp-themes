@@ -1,7 +1,7 @@
 /* @theme imc-gradient */
 
 /*
- * IMC English Gradient Theme
+ * IMC English Gradient Theme | Taiwanese Natural Heritage
  *
  * Approved treatments for new decks: Default (no class), section,
  * visual, practice, exercise, tiny. Legacy classes remain for existing decks.
@@ -10,12 +10,13 @@
  * Professional, human, conversational, and occasionally playful.
  *
  * Core colors:
- * Deep Navy: #122B4F
+ * Mountain Blue: #344F60
  * White: #FFFFFF
- * Gold: #F2A900
- * Soft Blue: #7FA0DD
- * Warm Paper: #F7F5EF
- * Peach: #F4B37A
+ * Muted Gold: #C3A16B
+ * Jade Green: #527B79
+ * Rice Paper: #F7F3E9
+ * Brick Red: #A65B4D
+ * Tea Green: #81947A
  */
 
 @import "default";
@@ -23,15 +24,17 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Vollkorn:wght@600;700&display=swap");
 
 :root {
-  --imc-navy: #122B4F;
+  --imc-navy: #344F60;
   --imc-white: #FFFFFF;
-  --imc-gold: #F2A900;
-  --imc-blue: #7FA0DD;
-  --imc-paper: #F7F5EF;
-  --imc-peach: #F4B37A;
+  --imc-gold: #C3A16B;
+  --imc-blue: #527B79;
+  --imc-paper: #F7F3E9;
+  --imc-peach: #A65B4D;
+  --imc-tea: #81947A;
+  --imc-cover-gold: #E8D3A7;
   --imc-ink: #171717;
   --imc-gray: #666666;
-  --imc-light-gray: #D0D0D0;
+  --imc-light-gray: #D3D5CC;
 
   font-family:
     Inter,
@@ -52,10 +55,10 @@ section {
 
   background-image:
     radial-gradient(circle at 0% 10%,
-      rgba(127, 160, 221, 0.20),
+      rgba(82, 123, 121, 0.20),
       transparent 32%),
     radial-gradient(circle at 100% 100%,
-      rgba(242, 169, 0, 0.10),
+      rgba(195, 161, 107, 0.10),
       transparent 28%),
     linear-gradient(135deg,
       var(--imc-white) 0%,
@@ -145,7 +148,7 @@ mark {
   padding: 0 3px 2px;
 
   background-color: var(--imc-gold);
-  color: var(--imc-navy);
+  color: var(--imc-ink);
 }
 
 /* =========================================================
@@ -195,9 +198,9 @@ section::after {
 section.blue {
   background-image:
     linear-gradient(135deg,
-      #EEF3FA 0%,
-      #DCE7F7 55%,
-      #B9CBE8 100%);
+      #EEF3F1 0%,
+      #DCE8E3 55%,
+      #BDD2CD 100%);
 
   color: var(--imc-ink);
 }
@@ -229,9 +232,9 @@ section.section,
 section.visual {
   background-image:
     linear-gradient(135deg,
-      #122B4F 0%,
-      #173B6C 65%,
-      #315E91 100%);
+      #344F60 0%,
+      #41666B 65%,
+      #527B79 100%);
 
   color: var(--imc-white);
 }
@@ -251,9 +254,9 @@ section.visual h6 {
   width: fit-content;
   max-width: 100%;
   padding: 0.15em 0.35em;
-  background-color: rgba(18, 43, 79, 0.85);
+  background-color: rgba(52, 79, 96, 0.85);
   border-radius: 6px;
-  color: var(--imc-gold);
+  color: var(--imc-cover-gold);
 }
 
 section.section p,
@@ -261,7 +264,7 @@ section.visual p {
   width: fit-content;
   max-width: 100%;
   padding: 0.15em 0.35em;
-  background-color: rgba(18, 43, 79, 0.85);
+  background-color: rgba(52, 79, 96, 0.85);
   border-radius: 6px;
 }
 
@@ -269,7 +272,7 @@ section.section strong,
 section.section li::marker,
 section.visual strong,
 section.visual li::marker {
-  color: var(--imc-gold);
+  color: var(--imc-cover-gold);
 }
 
 section.section a,
@@ -277,7 +280,7 @@ section.visual a {
   color: var(--imc-white);
 
   text-decoration: underline;
-  text-decoration-color: var(--imc-gold);
+  text-decoration-color: var(--imc-cover-gold);
   text-decoration-thickness: 2px;
   text-underline-offset: 0.12em;
 }
@@ -303,18 +306,18 @@ section.visual h4,
 section.visual h5,
 section.visual h6 {
   box-sizing: border-box;
-  background-color: rgba(18, 43, 79, 0.92);
+  background-color: rgba(52, 79, 96, 0.92);
 }
 
 section.visual p {
   box-sizing: border-box;
-  background-color: rgba(18, 43, 79, 0.92);
+  background-color: rgba(52, 79, 96, 0.92);
   color: #FFFFFF;
 }
 
 section.visual footer {
   color: #FFFFFF;
-  background-color: rgba(18, 43, 79, 0.92);
+  background-color: rgba(52, 79, 96, 0.92);
   width: fit-content;
   padding: 0.15em 0.35em;
   border-radius: 4px;
@@ -326,7 +329,7 @@ section.visual footer a {
 
 section.visual::after {
   color: #FFFFFF;
-  text-shadow: 0 1px 3px #122B4F;
+  text-shadow: 0 1px 3px #344F60;
 }
 
 /* =========================================================
@@ -335,22 +338,22 @@ section.visual::after {
    ========================================================= */
 
 section.focus {
-  border-left: 10px solid var(--imc-gold);
+  border-left: 10px solid var(--imc-peach);
 
   background-image:
     radial-gradient(circle at 85% 15%,
-      rgba(127, 160, 221, 0.30),
+      rgba(82, 123, 121, 0.30),
       transparent 35%),
     linear-gradient(135deg,
       var(--imc-white) 0%,
       var(--imc-paper) 55%,
-      #E7EEF9 100%);
+      #E4ECE8 100%);
 }
 
 section.exercise {
-  background-color: #FCE8BF;
-  background-image: linear-gradient(135deg, #FFF9E9 0%, #FCE8BF 50%, #F4CF92 100%);
-  border-left: 10px solid var(--imc-gold);
+  background-color: #EFE1C8;
+  background-image: linear-gradient(135deg, #FBF7ED 0%, #EFE1C8 50%, #E4CCAA 100%);
+  border-left: 10px solid var(--imc-peach);
 }
 
 section.focus h1,
@@ -402,10 +405,10 @@ section.casual {
 
   background-image:
     radial-gradient(circle at 90% 12%,
-      rgba(244, 179, 122, 0.38),
+      rgba(166, 91, 77, 0.15),
       transparent 28%),
     radial-gradient(circle at 8% 88%,
-      rgba(127, 160, 221, 0.22),
+      rgba(82, 123, 121, 0.22),
       transparent 30%),
     linear-gradient(135deg,
       var(--imc-white) 0%,
@@ -443,10 +446,10 @@ section.casual blockquote {
 section.thought {
   background-image:
     radial-gradient(circle at 88% 14%,
-      rgba(242, 169, 0, 0.18),
+      rgba(195, 161, 107, 0.18),
       transparent 30%),
     linear-gradient(135deg,
-      #FFFDF9 0%,
+      #FFFCF6 0%,
       var(--imc-paper) 100%);
 }
 
@@ -475,10 +478,10 @@ section.thought strong {
 section.dialogue {
   background-image:
     radial-gradient(circle at 5% 12%,
-      rgba(127, 160, 221, 0.22),
+      rgba(82, 123, 121, 0.22),
       transparent 30%),
     radial-gradient(circle at 95% 88%,
-      rgba(242, 169, 0, 0.13),
+      rgba(195, 161, 107, 0.13),
       transparent 28%),
     linear-gradient(135deg,
       var(--imc-white) 0%,
@@ -509,7 +512,7 @@ section.dialogue blockquote {
   margin: 0.15em 0 0.7em;
   padding: 0.5em 0.75em;
 
-  border: 1px solid rgba(18, 43, 79, 0.14);
+  border: 1px solid rgba(52, 79, 96, 0.14);
   border-left: 6px solid var(--imc-gold);
   border-radius: 12px;
 
@@ -526,8 +529,8 @@ section.choice {
   background-image:
     linear-gradient(135deg,
       #FFFFFF 0%,
-      #F7F5EF 50%,
-      #EEF3FA 100%);
+      #F7F3E9 50%,
+      #EEF3F1 100%);
 }
 
 section.choice table {
@@ -572,9 +575,9 @@ section.tiny table {
    ========================================================= */
 
 section.practice {
-  background-color: #DCE7F7;
-  background-image: linear-gradient(135deg, #F0F5FD 0%, #DCE7F7 45%, #A6BFE7 100%);
-  box-shadow: inset 10px 0 0 #315E91;
+  background-color: #E0E8D8;
+  background-image: linear-gradient(135deg, #F1F5EC 0%, #E0E8D8 45%, #C0CDB6 100%);
+  box-shadow: inset 10px 0 0 var(--imc-tea);
   color: var(--imc-ink);
 }
 
