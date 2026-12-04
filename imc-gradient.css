@@ -352,8 +352,8 @@ section.focus {
 }
 
 section.exercise {
-  background-color: #D5EDDA;
-  background-image: linear-gradient(135deg, #F1F9F2 0%, #D5EDDA 50%, #A5D7B2 100%);
+  background-color: #E8F1E9;
+  background-image: linear-gradient(135deg, #F8FBF8 0%, #E8F1E9 50%, #C9DECE 100%);
   border-left: 10px solid var(--imc-blue);
 }
 
@@ -582,8 +582,8 @@ section.tiny table {
    ========================================================= */
 
 section.practice {
-  background-color: #F5D9D3;
-  background-image: linear-gradient(135deg, #FFF5F3 0%, #F5D9D3 50%, #E9B0A7 100%);
+  background-color: #F5EAE4;
+  background-image: linear-gradient(135deg, #FDF9F7 0%, #F5EAE4 50%, #E7CFC3 100%);
   box-shadow: inset 10px 0 0 var(--imc-peach);
   color: var(--imc-ink);
 }
