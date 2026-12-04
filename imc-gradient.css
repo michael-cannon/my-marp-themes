@@ -34,8 +34,8 @@
   --imc-cover-gold: #E8D3A7;
   /* Legacy light gold accent */
   --imc-ink: #171717;
-  --imc-gray: #666666;
-  --imc-light-gray: #D6DAD7;
+  --imc-gray: #444444;
+  --imc-light-gray: #A4ACA8;
 
   font-family:
     Inter,
@@ -120,7 +120,7 @@ li {
 }
 
 li::marker {
-  color: var(--imc-blue);
+  color: #23483F;
 }
 
 strong {
@@ -255,7 +255,7 @@ section.visual h6 {
   width: fit-content;
   max-width: 100%;
   padding: 0.15em 0.35em;
-  background-color: rgba(38, 63, 80, 0.85);
+  background-color: rgba(38, 63, 80, 0.95);
   border-radius: 4px;
   color: var(--imc-paper);
 }
@@ -265,7 +265,7 @@ section.visual p {
   width: fit-content;
   max-width: 100%;
   padding: 0.15em 0.35em;
-  background-color: rgba(38, 63, 80, 0.85);
+  background-color: rgba(38, 63, 80, 0.95);
   border-radius: 4px;
 }
 
@@ -295,6 +295,26 @@ section.visual::after {
   color: rgba(255, 255, 255, 0.7);
 }
 
+/* High-contrast metadata on photographic covers. */
+section.section header,
+section.section footer,
+section.visual header,
+section.visual footer {
+  color: var(--imc-white);
+  background-color: rgba(38, 63, 80, 0.95);
+  width: fit-content;
+  max-width: 100%;
+  padding: 0.15em 0.35em;
+  border-radius: 4px;
+}
+
+section.section::after,
+section.visual::after {
+  color: var(--imc-white);
+  background-color: rgba(38, 63, 80, 0.95);
+  border-radius: 4px;
+}
+
 /* Visual-specific cover refinements. */
 section.visual {
   background-color: var(--imc-navy);
@@ -307,18 +327,18 @@ section.visual h4,
 section.visual h5,
 section.visual h6 {
   box-sizing: border-box;
-  background-color: rgba(38, 63, 80, 0.92);
+  background-color: rgba(38, 63, 80, 0.95);
 }
 
 section.visual p {
   box-sizing: border-box;
-  background-color: rgba(38, 63, 80, 0.92);
+  background-color: rgba(38, 63, 80, 0.95);
   color: #FFFFFF;
 }
 
 section.visual footer {
   color: #FFFFFF;
-  background-color: rgba(38, 63, 80, 0.92);
+  background-color: rgba(38, 63, 80, 0.95);
   width: fit-content;
   padding: 0.15em 0.35em;
   border-radius: 4px;
@@ -372,7 +392,7 @@ section.exercise h3,
 section.exercise h4,
 section.exercise h5,
 section.exercise h6 {
-  color: var(--imc-blue);
+  color: #23483F;
 }
 
 /* Preserve legacy focus styling; use jade accents for discussion. */
@@ -394,7 +414,7 @@ section.focus li::marker {
 }
 
 section.exercise li::marker {
-  color: var(--imc-blue);
+  color: #23483F;
 }
 
 /* =========================================================
@@ -594,11 +614,11 @@ section.practice h3,
 section.practice h4,
 section.practice h5,
 section.practice h6 {
-  color: #783D31;
+  color: #592B22;
 }
 
 section.practice li::marker {
-  color: #783D31;
+  color: #592B22;
 }
 
 /* =========================================================
@@ -619,11 +639,11 @@ section.feedback h3,
 section.feedback h4,
 section.feedback h5,
 section.feedback h6 {
-  color: #75603A;
+  color: #514022;
 }
 
 section.feedback li::marker {
-  color: #75603A;
+  color: #514022;
 }
 
 /* =========================================================
