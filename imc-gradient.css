@@ -335,7 +335,7 @@ section.visual::after {
 
 /* =========================================================
    EXERCISE / FOCUS: LEARNER ACTION (focus is legacy)
-   What should I think, say, write, revise, or do?
+   Exercise: discuss, explore, and communicate.
    ========================================================= */
 
 section.focus {
@@ -352,9 +352,9 @@ section.focus {
 }
 
 section.exercise {
-  background-color: #FAF5F1;
-  background-image: linear-gradient(135deg, #FFFFFF 0%, #FAF5F1 50%, #F5EBE5 100%);
-  border-left: 10px solid var(--imc-peach);
+  background-color: #D5EDDA;
+  background-image: linear-gradient(135deg, #F1F9F2 0%, #D5EDDA 50%, #A5D7B2 100%);
+  border-left: 10px solid var(--imc-blue);
 }
 
 section.focus h1,
@@ -362,33 +362,39 @@ section.focus h2,
 section.focus h3,
 section.focus h4,
 section.focus h5,
-section.focus h6,
+section.focus h6 {
+  color: var(--imc-navy);
+}
+
 section.exercise h1,
 section.exercise h2,
 section.exercise h3,
 section.exercise h4,
 section.exercise h5,
 section.exercise h6 {
-  color: var(--imc-navy);
+  color: var(--imc-blue);
 }
 
-/*
- * Brick red provides a restrained action accent.
- * Dark text maintains contrast on pale backgrounds.
- */
+/* Preserve legacy focus styling; use jade accents for discussion. */
 section.focus strong,
 section.exercise strong {
   color: var(--imc-navy);
-
   text-decoration-line: underline;
   text-decoration-color: var(--imc-peach);
   text-decoration-thickness: 2px;
   text-underline-offset: 0.12em;
 }
 
-section.focus li::marker,
-section.exercise li::marker {
+section.exercise strong {
+  text-decoration-color: var(--imc-blue);
+}
+
+section.focus li::marker {
   color: var(--imc-navy);
+}
+
+section.exercise li::marker {
+  color: var(--imc-blue);
 }
 
 /* =========================================================
@@ -571,15 +577,28 @@ section.tiny table {
 }
 
 /* =========================================================
-   PRACTICE: MODELS AND DEMONSTRATIONS
-   How can I do it? Keep inline dialogue and emphasis natural.
+   PRACTICE: MODELS AND TARGETED SKILL DEVELOPMENT
+   Focus, apply, and improve. Keep inline emphasis natural.
    ========================================================= */
 
 section.practice {
-  background-color: #F0F5F1;
-  background-image: linear-gradient(135deg, #FFFFFF 0%, #F0F5F1 45%, #E4EEE7 100%);
-  box-shadow: inset 10px 0 0 var(--imc-blue);
+  background-color: #F5D9D3;
+  background-image: linear-gradient(135deg, #FFF5F3 0%, #F5D9D3 50%, #E9B0A7 100%);
+  box-shadow: inset 10px 0 0 var(--imc-peach);
   color: var(--imc-ink);
+}
+
+section.practice h1,
+section.practice h2,
+section.practice h3,
+section.practice h4,
+section.practice h5,
+section.practice h6 {
+  color: #783D31;
+}
+
+section.practice li::marker {
+  color: #783D31;
 }
 
 /* =========================================================
