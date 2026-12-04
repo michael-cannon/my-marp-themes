@@ -4,7 +4,7 @@
  * IMC English Gradient Theme | Taiwanese Contemporary Heritage
  *
  * Approved treatments for new decks: Default (no class), section,
- * visual, practice, exercise, tiny. Legacy classes remain for existing decks.
+ * visual, practice, exercise, feedback, tiny. Legacy classes remain for existing decks.
  *
  * Brand character:
  * Professional, human, conversational, and occasionally playful.
@@ -599,6 +599,31 @@ section.practice h6 {
 
 section.practice li::marker {
   color: #783D31;
+}
+
+/* =========================================================
+   FEEDBACK: REFLECTION AND LESSON CLOSURE
+   Reflect, share, and shape future learning.
+   ========================================================= */
+
+section.feedback {
+  background-color: #F4EEDF;
+  background-image: linear-gradient(135deg, #FDFBF6 0%, #F4EEDF 50%, #E6D8B8 100%);
+  border-left: 10px solid var(--imc-gold);
+  color: var(--imc-ink);
+}
+
+section.feedback h1,
+section.feedback h2,
+section.feedback h3,
+section.feedback h4,
+section.feedback h5,
+section.feedback h6 {
+  color: #75603A;
+}
+
+section.feedback li::marker {
+  color: #75603A;
 }
 
 /* =========================================================
