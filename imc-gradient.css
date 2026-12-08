@@ -315,43 +315,120 @@ section.visual::after {
   border-radius: 4px;
 }
 
-/* Visual-specific cover refinements. */
+/* =========================================================
+   VISUAL: IMAGE-BACKED CONVERSATION AND EXPLORATION
+   ========================================================= */
+
 section.visual {
+  --visual-panel: rgba(38, 63, 80, 0.95);
+  --visual-radius: 4px;
   background-color: var(--imc-navy);
+  color: var(--imc-white);
 }
 
+/* Readable content-width background panels */
+section.visual h1,
+section.visual h2,
+section.visual h3,
+section.visual h4,
+section.visual h5,
+section.visual h6,
+section.visual p,
+section.visual ul,
+section.visual ol,
+section.visual blockquote {
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: 100%;
+  background-color: var(--visual-panel);
+  border-radius: var(--visual-radius);
+  color: var(--imc-white);
+}
+
+/* Headings */
 section.visual h1,
 section.visual h2,
 section.visual h3,
 section.visual h4,
 section.visual h5,
 section.visual h6 {
-  box-sizing: border-box;
-  background-color: rgba(38, 63, 80, 0.95);
+  padding: 0.15em 0.35em;
+  color: var(--imc-paper);
 }
 
+/* Paragraphs */
 section.visual p {
-  box-sizing: border-box;
-  background-color: rgba(38, 63, 80, 0.95);
-  color: #FFFFFF;
+  padding: 0.2em 0.4em;
 }
 
+/* Grouped lists */
+section.visual ul,
+section.visual ol {
+  padding: 0.3em 0.6em 0.3em 1.6em;
+}
+
+section.visual li {
+  margin-bottom: 0.2em;
+}
+
+section.visual li:last-child {
+  margin-bottom: 0;
+}
+
+/* Prevent overlapping backgrounds in nested content */
+section.visual li p,
+section.visual li ul,
+section.visual li ol,
+section.visual blockquote p,
+section.visual blockquote ul,
+section.visual blockquote ol {
+  background-color: transparent;
+  padding: 0;
+  width: auto;
+}
+
+section.visual li ul,
+section.visual li ol,
+section.visual blockquote ul,
+section.visual blockquote ol {
+  padding-left: 1.4em;
+}
+
+/* Inline emphasis */
+section.visual strong,
+section.visual em,
+section.visual li::marker {
+  color: var(--imc-paper);
+}
+
+/* Blockquotes */
+section.visual blockquote {
+  padding: 0.35em 0.6em;
+  border-left: 4px solid var(--imc-gold);
+}
+
+/* Image attribution and metadata */
+section.visual header,
 section.visual footer {
-  color: #FFFFFF;
-  background-color: rgba(38, 63, 80, 0.95);
+  color: var(--imc-white);
+  background-color: var(--visual-panel);
   width: fit-content;
   padding: 0.15em 0.35em;
-  border-radius: 4px;
+  border-radius: var(--visual-radius);
 }
 
 section.visual footer a {
-  color: #FFFFFF;
+  color: var(--imc-white);
 }
 
+/* Pagination */
 section.visual::after {
-  color: #FFFFFF;
+  color: var(--imc-white);
+  background-color: var(--visual-panel);
+  border-radius: var(--visual-radius);
   text-shadow: 0 1px 3px #263F50;
 }
+
 
 /* =========================================================
    EXERCISE / FOCUS: LEARNER ACTION (focus is legacy)
